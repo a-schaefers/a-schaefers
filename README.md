@@ -1,4 +1,4 @@
-**Devops | Full stack dev | Gamedev | Founder**
+**Building software, systems, games, and independent businesses.**
 
 ### What I'm working on
 

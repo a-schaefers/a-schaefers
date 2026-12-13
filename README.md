@@ -4,7 +4,7 @@
 
 - **[Land of Enchantment Games](https://enchant.games)**<br>My indie game studio.
 - **[Mere Catholicity](https://merecatholicity.com) and [Lérins Press](https://press.merecatholicity.com)**<br>A research library, social network and online Christian community, with a publishing house of its own, Lérins Press. ([Git](https://github.com/merecatholicity/merecatholicity.com))
-- **Heartland Metal Industries, coming soon**<br>Fabricated products designed in FreeCAD, for sale on Amazon, Etsy and more.
+- **[Heartland Metal Industries](https://heartlandmetalindustries.com), coming soon**<br>Metal things for the garden, the grill and the garage, designed in FreeCAD, for sale on Amazon, Etsy and more. ([Git](https://github.com/a-schaefers/heartlandmetalindustries.com))
 - **Before this**<br>Five years of DevOps @upgrade.com @immaculatastudios.com @skvare.com, and before that a KISS Linux maintainer under Dylan Araps.
 
 ### More projects

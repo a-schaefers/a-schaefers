@@ -14,7 +14,7 @@
 - **[EaaLM](https://emacs-os.github.io/EaaLM/)**, Emacs as a Lisp Machine, an AI-native environment where you and an agent work in the same Emacs, on the same screen. ([Git](https://github.com/emacs-os/EaaLM))
 - **[emacs-os-mcp](https://github.com/emacs-os/emacs-os-mcp)**, a pure Emacs Lisp MCP server that lets an agent press keys, run commands and see the screen.
 - **[emacs-os-commander](https://github.com/emacs-os/emacs-os-commander)**, the buffer where you talk to the agent, on `` C-` `` or `F12`.
-- **[Stasis Linux](https://stasislinux.org)**, my own Linux distro. ([Git](https://codeberg.org/sta_sis/stasis))
+- **[Stasis Linux](https://stasislinux.org)**, my own Linux distro. ([Git](https://github.com/stasislinux/stasis))
 - **[embr.el](https://github.com/emacs-os/embr.el)**, a web browser inside Emacs.
 - **[mpv-canvas.el](https://github.com/emacs-os/mpv-canvas)**, video inside an Emacs buffer, played by mpv straight into an Emacs 32 canvas image.
 - **[el-init](https://github.com/emacs-os/el-init)**, Emacs as PID 1.

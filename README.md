@@ -8,7 +8,7 @@
 - **[Pineroot Network](https://pineroot.net)**<br>A private, peer-to-peer digital commonwealth where your identity lives on your own hardware. ([Git](https://github.com/The-Pineroot-Network/digital-commonwealth))
 - **[Workbench](https://github.com/a-schaefers/workbench)**<br>Turns your coding agent into an orchestrated creative studio. The lead agent plans, reviews and makes images, audio and video while subagents, on your GPU or an API, write, test and run the work. Works with Claude Code, OpenCode and Antigravity.
 - **[EaaLM](https://emacs-os.github.io/EaaLM/)**<br>Emacs as a Lisp Machine, an AI-native environment where you and an agent work in the same Emacs, on the same screen. ([Git](https://github.com/emacs-os/EaaLM))
-- **Before this**<br>Five years of DevOps with Kubernetes, AWS and Terraform @upgrade.com @immaculatastudios.com @skvare.com, and before that the [GNU stack maintainer](https://github.com/dylanaraps/community/issues/1135#issue-680616646) for [KISS Linux](https://github.com/dylanaraps/community/graphs/contributors?all=1) under Dylan Araps.
+- **Before this**<br>Five years of DevOps with Kubernetes, AWS and Terraform @upgrade.com @immaculatastudios.com @skvare.com, and before that the [GNU stack maintainer](https://github.com/dylanaraps/community/issues/1165#issue-688389481) for [KISS Linux](https://github.com/dylanaraps/community/graphs/contributors?all=1) under Dylan Araps.
 
 ### More projects
 

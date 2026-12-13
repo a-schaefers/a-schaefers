@@ -1,4 +1,4 @@
-Senior DevOps engineer, Linux and Emacs hacker, indie developer in New Mexico.
+Senior DevOps engineer / Full Stack developer, Linux and Emacs hacker, indie developer in New Mexico.
 
 ### What I'm working on
 

@@ -3,7 +3,7 @@ Senior DevOps engineer / Full Stack developer, Linux and Emacs hacker, indie dev
 ### What I'm working on
 
 - **[Land of Enchantment Games](https://enchant.games)**<br>My indie game studio.
-- **[Mere Catholicity](https://merecatholicity.com) and [Lérins Press](https://press.merecatholicity.com)**<br>Mere Catholicity is a research library, social network and AI research librarian built around the common faith of the first millennium. It has original research papers, the Fathers and the councils, the King James Bible read aloud, and a community of Orthodox, Roman Catholic and Protestant members with a feed, a forum and private messages. Lérins Press is its publishing house, a 245-title catalogue scheduled through 2029, from the Fathers and Newman to the American founding and the great books, in hardcover, paperback and Kindle. ([Git](https://github.com/merecatholicity/merecatholicity.com))
+- **[Mere Catholicity](https://merecatholicity.com) and [Lérins Press](https://press.merecatholicity.com)**<br>A research library, social network and AI librarian for the common faith, with a publishing house of its own, Lérins Press. ([Git](https://github.com/merecatholicity/merecatholicity.com))
 - **Heartland Metal Industries, coming soon**<br>Fabricated products designed in FreeCAD, for sale on Amazon, Etsy and more.
 - **Before this**<br>Five years of DevOps (Kubernetes, Terraform, AWS), and before that a KISS Linux maintainer.
 

@@ -1,4 +1,4 @@
-Senior DevOps engineer / Full Stack developer, Linux and Emacs hacker, indie developer in New Mexico.
+**Devops | Full stack dev | Gamedev | Founder**
 
 ### What I'm working on
 

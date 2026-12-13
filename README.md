@@ -2,12 +2,12 @@ Senior DevOps engineer, Linux and Emacs hacker, indie developer in New Mexico.
 
 ### What I'm working on
 
+- **[Land of Enchantment Games](https://enchant.games)**<br>My indie game studio.
+- **[Mere Catholicity](https://merecatholicity.com) and [Lérins Press](https://press.merecatholicity.com)**<br>A library of the Fathers and the classics, and the paperbacks made from it. ([Git](https://github.com/merecatholicity/merecatholicity.com))
+- **Heartland Metal Industries, coming soon**<br>Fabricated products designed in FreeCAD, for sale on Amazon, Etsy and more.
+- **[Pineroot Network](https://pineroot.net)**<br>A private, peer-to-peer digital commonwealth where your identity lives on your own hardware. ([Git](https://github.com/The-Pineroot-Network/digital-commonwealth))
 - **[Workbench](https://github.com/a-schaefers/workbench)**<br>Turns your coding agent into an orchestrated creative studio. The lead agent plans, reviews and makes images, audio and video while subagents, on your GPU or an API, write, test and run the work. Works with Claude Code, OpenCode and Antigravity.
 - **[EaaLM](https://emacs-os.github.io/EaaLM/)**<br>Emacs as a Lisp Machine, an AI-native environment where you and an agent work in the same Emacs, on the same screen. ([Git](https://github.com/emacs-os/EaaLM))
-- **[Pineroot Network](https://pineroot.net)**<br>A private, peer-to-peer digital commonwealth where your identity lives on your own hardware. ([Git](https://github.com/The-Pineroot-Network/digital-commonwealth))
-- **[Mere Catholicity](https://merecatholicity.com) and [Lérins Press](https://press.merecatholicity.com)**<br>A library of the Fathers and the classics, and the paperbacks made from it. ([Git](https://github.com/merecatholicity/merecatholicity.com))
-- **[Land of Enchantment Games](https://enchant.games)**<br>My indie game studio.
-- **Heartland Metal Industries, coming soon**<br>Fabricated products designed in FreeCAD, for sale on Amazon, Etsy and more.
 - **Before this**<br>Five years of DevOps (Kubernetes, Terraform, AWS), and before that a KISS Linux maintainer.
 
 ### More projects

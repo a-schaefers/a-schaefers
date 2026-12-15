@@ -3,7 +3,7 @@
 ### What I'm working on
 
 - **[Land of Enchantment Games](https://enchant.games)**<br>My indie game studio. ([Git](https://github.com/LandOfEnchantment/enchant.games))
-- **[Mere Catholicity](https://merecatholicity.com) and [Lérins Press](https://press.merecatholicity.com)**<br>A research library, social network and online Christian community, with a publishing house of its own, Lérins Press. ([Git](https://github.com/merecatholicity/merecatholicity.com))
+- **[Mere Catholicity](https://merecatholicity.com) and [Lérins Press](https://press.merecatholicity.com)**<br>A research library, social network and online Christian community, with its own publishing house, Lérins Press. ([Git](https://github.com/merecatholicity/merecatholicity.com))
 - **[Heartland Metal Industries](https://heartlandmetalindustries.com)**<br>Metal things for the garden, the grill and the garage, designed in FreeCAD, for sale on Amazon, Etsy and more. ([Git](https://github.com/a-schaefers/heartlandmetalindustries.com))
 - **[Pineroot Network](https://pineroot.net)**<br>A private, peer-to-peer digital commonwealth where your identity lives on your own hardware. ([Git](https://github.com/The-Pineroot-Network/digital-commonwealth))
 - **[Workbench](https://github.com/a-schaefers/workbench)**<br>Turns your coding agent into an orchestrated creative studio. The lead agent plans, reviews and makes images, audio and video while subagents, on your GPU or an API, write, test and run the work. Works with Claude Code, OpenCode and Antigravity.

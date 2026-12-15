@@ -8,7 +8,7 @@
 - **[The Pineroot Network](https://pineroot.net)** ([Git](https://github.com/The-Pineroot-Network/digital-commonwealth))<br>A private, peer-to-peer digital commonwealth where your identity lives on your own hardware.
 - **[Workbench AI Harness](https://github.com/a-schaefers/workbench)** ([Git](https://github.com/a-schaefers/workbench))<br>Turns your coding agent into an orchestrated creative studio. The lead agent plans, reviews and makes images, audio and video while subagents, on your GPU or an API, write, test and run the work. Works with Claude Code, OpenCode and Antigravity.
 - **[EaaLM](https://emacs-os.github.io/EaaLM/)** ([Git](https://github.com/emacs-os/EaaLM))<br>Emacs as a Lisp Machine, an AI-native environment where you and an agent work in the same Emacs, on the same screen.
-- **Before this**<br>Five years of DevOps with Kubernetes, AWS and Terraform @upgrade.com @immaculatastudios.com @skvare.com, and before that the [GNU stack maintainer](https://github.com/dylanaraps/community/issues/1165#issue-688389481) for [KISS Linux](https://github.com/dylanaraps/community/graphs/contributors?all=1) under Dylan Araps.
+- **DevOps**<br>10 years of DevOps. I've seen the industry shift from Ansible and monoliths on a VPS to Terraformed cloud microservices on Kubernetes, and now AI. Senior DevOps @immaculatastudios.com, DevOps @skvare.com and @upgrade.com, and before that the [GNU stack maintainer](https://github.com/dylanaraps/community/issues/1165#issue-688389481) for [KISS Linux](https://github.com/dylanaraps/community/graphs/contributors?all=1) under Dylan Araps.
 
 ### More projects
 

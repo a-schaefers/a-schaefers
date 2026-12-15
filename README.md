@@ -2,7 +2,7 @@
 
 ### What I'm working on
 
-- **[Land of Enchantment Games](https://enchant.games)** ([Git](https://github.com/LandOfEnchantment/enchant.games))<br>My indie game studio.
+- **[Land of Enchantment Games](https://enchant.games)** ([Git](https://github.com/LandOfEnchantment/enchant.games))<br>Land of Enchantment Games is an independent game studio based in New Mexico, USA.
 - **[Mere Catholicity](https://merecatholicity.com) and [Lérins Press](https://press.merecatholicity.com)** ([Git](https://github.com/merecatholicity/merecatholicity.com))<br>A research library, social network and online Christian community, with its own publishing house, Lérins Press.
 - **[Heartland Metal Industries](https://heartlandmetalindustries.com)** ([Git](https://github.com/a-schaefers/heartlandmetalindustries.com))<br>Metal things for the garden, the grill and the garage, designed in FreeCAD, for sale on Amazon, Etsy and more.
 - **[The Pineroot Network](https://pineroot.net)** ([Git](https://github.com/The-Pineroot-Network/digital-commonwealth))<br>A private, peer-to-peer digital commonwealth where your identity lives on your own hardware.

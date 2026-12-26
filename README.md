@@ -29,7 +29,7 @@ From the Pacific Northwest, by way of Hawaiʻi.<br>Currently based in New Mexico
 
 **At Immaculata Studios**
 
-I ran the Senior DevOps department and made all the technology decisions. I rebuilt the company from the ground up, hand in hand with the CEO.
+I ran the DevOps department and made all the technology decisions. I rebuilt the company from the ground up, hand in hand with the CEO.
 
 I attended meetings with the CEO, pitching potential clients and communicating the vision. I reviewed products and made technical decisions I could defend.
 

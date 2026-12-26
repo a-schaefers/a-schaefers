@@ -1,6 +1,8 @@
 <!-- Written by scripts/github-profile.ts in a-schaefers/adamschaefers.com from the site's own words. Edit content/index.org there. -->
 
-**Founder · Systems Architect · Full-Stack Developer · Senior DevOps Engineer**
+## Independent Systems Engineer & Creative Technologist
+
+Founder · Systems Architect · Full-Stack Developer · Senior DevOps Engineer
 
 ### About
 

@@ -6,7 +6,7 @@ Founder · Systems Architect · Full-Stack Developer · Senior DevOps Engineer
 
 ### About
 
-I start companies.<br>I guide others into the AI age.
+Guiding organizations into the AI age.
 
 From the Pacific Northwest, by way of Hawaiʻi.<br>New Mexico now.
 
@@ -23,12 +23,29 @@ From the Pacific Northwest, by way of Hawaiʻi.<br>New Mexico now.
 - **MeerWord.app** (coming soon)<br>Ecumenical alternative to Logos and Verbum Bible software, written in Rust, with MeerAI integration
 - **[MereCatholicity.com](https://merecatholicity.com)** ([Git](https://github.com/merecatholicity/merecatholicity.com))<br>Online ecumenical Christian research library
 
+### Story
+
+7 years of DevOps, and 3 before in open source. I've seen the industry shift from Ansible and monoliths to Terraformed cloud microservices on Kubernetes, and now AI. Senior DevOps @immaculatastudios.com, DevOps @skvare.com and @upgrade.com, and before that the [GNU stack maintainer](https://github.com/dylanaraps/community/issues/1165#issue-688389481) for [KISS Linux](https://github.com/dylanaraps/community/graphs/contributors?all=1) under Dylan Araps (Neofetch).
+
+**At Immaculata Studios**
+
+I ran the Senior DevOps department and made all the technology decisions. I rebuilt the company from the ground up, hand in hand with the CEO.
+
+I attended meetings with the CEO, pitching potential clients and communicating the vision. I reviewed products and made technical decisions I could defend.
+
+Between there and Skvare, dozens of people have worked with what I built, on hundreds of sites, some with millions of viewers.
+
+**At Upgrade**
+
+I was a cog in a machine, one of about 25 DevOps engineers. I wanted to help drive a company, so I left to start my own.
+
+Michael Jordan tried baseball. Then he went back to basketball and won three more championships.
+
 ### Latest
 
 - **[The Pineroot Network](https://pineroot.net)** ([Git](https://github.com/The-Pineroot-Network/digital-commonwealth))<br>A private, peer-to-peer digital commonwealth where your identity lives on your own hardware.
 - **[EaaLM](https://emacs-os.github.io/EaaLM/)** ([Git](https://github.com/emacs-os/EaaLM))<br>Emacs as a Lisp Machine, an AI-native environment where you and an agent work in the same Emacs, on the same screen.
 - **[WorkbenchAI](https://github.com/a-schaefers/workbench)**<br>AI harness plugin. It turns your coding agent into an orchestrated creative studio. The lead agent plans, reviews and makes images, audio and video while subagents, on your GPU or an API, write, test and run the work. Works with Claude Code, OpenCode and Antigravity.
-- **Story**<br>7 years of DevOps, and 3 before in open source. I've seen the industry shift from Ansible and monoliths to Terraformed cloud microservices on Kubernetes, and now AI. Senior DevOps @immaculatastudios.com, DevOps @skvare.com and @upgrade.com, and before that the [GNU stack maintainer](https://github.com/dylanaraps/community/issues/1165#issue-688389481) for [KISS Linux](https://github.com/dylanaraps/community/graphs/contributors?all=1) under Dylan Araps (Neofetch).
 
 ### More projects
 

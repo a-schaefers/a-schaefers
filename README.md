@@ -6,7 +6,7 @@ Founder · Systems Architect · Full-Stack Developer · Senior DevOps Engineer
 
 ### About
 
-Guiding organizations into the AI age.
+Guiding organizations into the age of AI.
 
 From the Pacific Northwest, by way of Hawaiʻi.<br>Currently based in New Mexico, USA.
 

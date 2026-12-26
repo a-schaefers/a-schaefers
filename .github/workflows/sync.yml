@@ -1,0 +1,25 @@
+# Keeps README.md (the page at github.com/a-schaefers) saying what adamschaefers.com says.
+# The script and the words are the site's own, from its master branch, which is what is live.
+# No secrets: this repository's own token commits the README, only when it changed.
+name: Sync with the site
+on:
+  schedule:
+    - cron: '17 13 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: sync
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: git clone -q --depth 1 https://github.com/a-schaefers/adamschaefers.com "$RUNNER_TEMP/site"
+      - run: node "$RUNNER_TEMP/site/scripts/github-profile.ts" README.md
+      - run: |
+          git diff --quiet README.md && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -qm 'Sync with adamschaefers.com' README.md
+          git push -q

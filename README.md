@@ -8,7 +8,7 @@ Founder · Systems Architect · Full-Stack Developer · Senior DevOps Engineer
 
 Guiding organizations into the AI age.
 
-From the Pacific Northwest, by way of Hawaiʻi.<br>New Mexico now.
+From the Pacific Northwest, by way of Hawaiʻi.<br>Currently based in New Mexico, USA.
 
 [Write to me](https://adamschaefers.com/inquiries/).
 

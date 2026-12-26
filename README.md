@@ -43,12 +43,14 @@ Michael Jordan tried baseball. Then he went back to basketball and won three mor
 
 ### Latest
 
+AI agents are a workforce. Somebody has to plan their work, set their limits and check what comes back, and that's leadership before it's programming. The people doing the work should also own what it runs on. I'm building for both.
+
 - **[The Pineroot Network](https://pineroot.net)** ([Git](https://github.com/The-Pineroot-Network/digital-commonwealth))<br>A private, peer-to-peer digital commonwealth where your identity lives on your own hardware.
-- **[EaaLM](https://emacs-os.github.io/EaaLM/)** ([Git](https://github.com/emacs-os/EaaLM))<br>Emacs as a Lisp Machine, an AI-native environment where you and an agent work in the same Emacs, on the same screen.
 - **[WorkbenchAI](https://github.com/a-schaefers/workbench)**<br>AI harness plugin. It turns your coding agent into an orchestrated creative studio. The lead agent plans, reviews and makes images, audio and video while subagents, on your GPU or an API, write, test and run the work. Works with Claude Code, OpenCode and Antigravity.
 
 ### More projects
 
+- **[EaaLM](https://emacs-os.github.io/EaaLM/)** ([Git](https://github.com/emacs-os/EaaLM)), Emacs as a Lisp Machine, an AI-native environment where you and an agent work in the same Emacs, on the same screen.
 - **[emacs-os-mcp](https://github.com/emacs-os/emacs-os-mcp)**, a pure Emacs Lisp MCP server that lets an agent press keys, run commands and see the screen.
 - **[emacs-os-commander](https://github.com/emacs-os/emacs-os-commander)**, the buffer where you talk to the agent, on `` C-` `` or `F12`.
 - **[Stasis Linux](https://stasislinux.github.io/)** ([Git](https://github.com/stasislinux/stasis)), my own Linux distro.

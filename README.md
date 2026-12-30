@@ -32,8 +32,6 @@ Between there and Skvare, dozens of people have worked with what I built, on hun
 
 I was a cog in a machine, one of about 25 DevOps engineers. I wanted to help drive a company, so I left to start my own.
 
-Michael Jordan tried baseball. Then he went back to basketball and won three more championships.
-
 ### Latest
 
 AI agents are a workforce. Somebody has to plan their work, set their limits and check what comes back, and that's leadership before it's programming. The people doing the work should also own what it runs on. I'm building for both.

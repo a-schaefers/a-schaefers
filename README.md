@@ -14,14 +14,7 @@ From the Pacific Northwest, by way of Hawaiʻi.<br>Currently based in New Mexico
 
 ### Founder of
 
-- **[Enchant.games](https://enchant.games)** ([Git](https://github.com/LandOfEnchantment/enchant.games))<br>Land of Enchantment Games, an independent game studio
-- **[HeartlandMetalIndustries.com](https://heartlandmetalindustries.com)** ([Git](https://github.com/a-schaefers/heartlandmetalindustries.com))<br>Metal things for the garden, the grill and the garage
-- **[AmericanPaperbacks.com](https://americanpaperbacks.com)**<br>A subdivision of Lérins Press specializing in early American writing
-- **[LerinsPress.com](https://lerinspress.com)**<br>The publishing arm of Mere Catholicity
-- **MeerChristian.com | Meer.faith** (coming soon)<br>Ecumenical Christian social media and dating platform for the web, iOS and Android, with MeerAI and the MereCatholicity.com research library built in
-- **MeerAI.app** (coming soon)<br>Ecumenical alternative to Magisterium.ai
-- **MeerWord.app** (coming soon)<br>Ecumenical alternative to Logos and Verbum Bible software, written in Rust, with MeerAI integration
-- **[MereCatholicity.com](https://merecatholicity.com)** ([Git](https://github.com/merecatholicity/merecatholicity.com))<br>Online ecumenical Christian research library
+- **[SchaefersGroup.com](https://schaefersgroup.com)** ([Git](https://github.com/a-schaefers/schaefersgroup.com))<br>An independent firm<br>Metalwork · Publishing · Software · Games
 
 ### Story
 

@@ -6,11 +6,11 @@ Founder · Systems Architect · Full-Stack Developer · Senior DevOps Engineer
 
 ### About
 
-Guiding organizations into the age of AI.
+Hey, I'm Adam. I work on guiding organizations into the age of AI and building infrastructure and tools for agents.
 
-From the Pacific Northwest, by way of Hawaiʻi.<br>Currently based in New Mexico, USA.
+I'm originally from the Pacific Northwest, but I'm currently based in New Mexico, USA, by way of Hawaiʻi.
 
-[Write to me](https://adamschaefers.com/inquiries/).
+I am passionate about books. If you'd like a free book, [send me an email](https://adamschaefers.com/inquiries/) with your address. I am trying to do this in honor of the memory of [George Verwer](https://www.uk.om.org/about-george-verwer), the founder of Operation Mobilization.
 
 ### Founder of
 

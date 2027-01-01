@@ -10,7 +10,7 @@ Hey, I'm Adam. I work on guiding organizations into the age of AI and building i
 
 I'm originally from the Pacific Northwest, but I'm currently based in New Mexico, USA, by way of Hawaiʻi.
 
-I am passionate about books. If you'd like a free book, [send me an email](https://adamschaefers.com/inquiries/) with your address. I am trying to do this in honor of the memory of [George Verwer](https://www.uk.om.org/about-george-verwer), the founder of Operation Mobilization.
+I am passionate about books. If you'd like a free book, [send me an email](https://adamschaefers.com/inquiries/) with your address. I am doing this in honor of the memory of [George Verwer](https://www.uk.om.org/about-george-verwer), the founder of Operation Mobilization.
 
 ### Founder of
 
